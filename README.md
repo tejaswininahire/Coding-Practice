@@ -19,4 +19,12 @@ My daily coding practice solutions from LeetCode and HackerRank.
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/tejaswininahire/Coding-Practice/tree/master/0101-symmetric-tree) |
+## Array
+|  |
+| ------- |
+| [0040-combination-sum-ii](https://github.com/tejaswininahire/Coding-Practice/tree/master/0040-combination-sum-ii) |
+## Backtracking
+|  |
+| ------- |
+| [0040-combination-sum-ii](https://github.com/tejaswininahire/Coding-Practice/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
