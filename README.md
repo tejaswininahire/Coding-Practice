@@ -32,4 +32,12 @@ My daily coding practice solutions from LeetCode and HackerRank.
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/tejaswininahire/Coding-Practice/tree/master/0041-first-missing-positive) |
+## String
+|  |
+| ------- |
+| [0072-edit-distance](https://github.com/tejaswininahire/Coding-Practice/tree/master/0072-edit-distance) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0072-edit-distance](https://github.com/tejaswininahire/Coding-Practice/tree/master/0072-edit-distance) |
 <!---LeetCode Topics End-->
